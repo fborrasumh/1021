@@ -1,0 +1,71 @@
+{
+  "slug": "1021",
+  "name": "RutaAnatomIA",
+  "tagline": "Práctica de recuperación espaciada, imágenes seccionales sin etiquetas y casos con pistas para Anatomía Humana I",
+  "eyebrow": "1021 Anatomía Humana I · Grado en Medicina · Universidad Miguel Hernández de Elche",
+  "h1": "Recorre el cuerpo humano *sin etiquetas*: repasa, reconoce y razona",
+  "lede": "Práctica formativa y sin nota para Anatomía Humana I: repaso espaciado con una ruta que te explica por qué te toca cada pregunta, esquemas seccionales sin etiquetas por regiones y casos con pistas que no dan la solución. Todo lo evaluable se corrige por código y funciona sin clave de IA.",
+  "logo_icon": "target",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "nucleo.js",
+    "ui.js"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "i18n": {
+    "en": {
+      "title": "RutaAnatomIA · Spaced practice, unlabelled sectional diagrams and hint-based cases for Human Anatomy I",
+      "eyebrow": "1021 Human Anatomy I · Degree in Medicine · Miguel Hernández University of Elche",
+      "h1": "Walk through the human body *without labels*: review, recognise and reason",
+      "lede": "Formative, ungraded practice for Human Anatomy I: spaced review with a route that tells you why each question comes up, unlabelled sectional diagrams by region, and cases with hints that never give away the answer. Everything assessable is marked by code and works without an AI key."
+    },
+    "pt": {
+      "title": "RutaAnatomIA · Prática espaçada, esquemas seccionais sem legendas e casos com pistas para Anatomia Humana I",
+      "eyebrow": "1021 Anatomia Humana I · Licenciatura em Medicina · Universidade Miguel Hernández de Elche",
+      "h1": "Percorra o corpo humano *sem legendas*: reveja, reconheça e raciocine",
+      "lede": "Prática formativa e sem nota para Anatomia Humana I: revisão espaçada com um percurso que lhe explica porque surge cada pergunta, esquemas seccionais sem legendas por regiões e casos com pistas que não revelam a solução. Tudo o que é avaliável é corrigido por código e funciona sem chave de IA."
+    }
+  },
+  "authors": [
+    {
+      "name": "SALVADOR MARTÍNEZ PEREZ",
+      "given": "Salvador",
+      "family": "Martínez Perez",
+      "orcid": "0000-0002-9320-4103",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "idea_credit": "A partir de la ficha de rediseño de SALVADOR MARTÍNEZ PEREZ (programa MedicinIA).",
+  "catalog": {
+    "cat": "med",
+    "icon": "ti-compass",
+    "sub_es": "Anatomía Humana I: repaso espaciado, imágenes sin etiquetas y casos con pistas",
+    "desc_es": "Práctica formativa y sin nota para la asignatura 1021 Anatomía Humana I (Grado en Medicina, UMH): repaso espaciado con ruta explicable, reconocimiento de estructuras en esquemas seccionales sin etiquetas y casos con pistas que no dan la solución. La corrección es por código; la IA es opcional y nunca califica.",
+    "sub_en": "Human Anatomy I: spaced review, unlabelled diagrams and hint-based cases",
+    "desc_en": "Formative, ungraded practice for subject 1021 Human Anatomy I (Degree in Medicine, UMH): spaced review with an explainable route, recognition of structures in unlabelled sectional diagrams and cases with hints that do not give away the answer. Marking is done by code; AI is optional and never grades.",
+    "tit_es": "RutaAnatomIA",
+    "comp_es": "Anatomía Humana I",
+    "tit_en": "RutaAnatomIA",
+    "comp_en": "Human Anatomy I"
+  }
+}
