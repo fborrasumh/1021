@@ -1,110 +1,110 @@
 # Autopsia de la Guía Docente · 1021 ANATOMÍA HUMANA I
 
-Fuente: `entrada/guia-docente.txt` (impresión de la guía del curso 2026-2027, 19 páginas, «Fecha de validación de la guía docente: 29/06/2026»). Las páginas se citan como «p. n/19» según el pie de la impresión. Las citas entre «» son literales (se comprobaron por código contra el texto de la guía, ignorando mayúsculas, tildes y signos). Lo que la guía no dice se marca **«no consta»**.
+Fuente: `entrada/guia-docente.txt` (impresión de la guía del curso 2026-2027, 19 páginas; «Fecha de validación de la guía docente: 29/06/2026»). Las citas entre «» son literales; «p. n» es la página de la impresión. Lo que la guía no dice se marca «no consta».
 
-La crítica va dirigida al documento, no a quien lo escribió: es una guía más completa que la media en el detalle de los temas, y precisamente por eso se ven mejor sus huecos.
+## 1. Ficha (literal)
 
-## 1. Ficha (p. 1-2)
-
-| Campo | Guía |
+| Campo | Valor |
 |---|---|
 | Código | 1021 |
-| Asignatura | ANATOMÍA HUMANA I |
+| Nombre | ANATOMÍA HUMANA I |
 | Titulación | Grado en Medicina. Plan 2024 (Facultad de Medicina) |
-| Curso / semestre | Curso 1 de Grado en Medicina. Plan 2024 · semestre 1 |
+| Curso / semestre | Curso 1 de Grado en Medicina. Plan 2024 · Semestre 1 |
 | Tipo | Básica |
 | Idioma | Castellano |
 | ECTS | 6 (Teoría: 4 · Práctica: 2) |
 | Departamento / área | Histología y Anatomía · ANATOMÍA Y EMBRIOLOGÍA HUMANA |
-| Curso académico | 2026-2027 |
-| Descripción | «Estudio de la embriología. Generalidades de Anatomía y regiones parietales de cabeza, cuello y tronco.» |
-| Profesorado | MARTÍNEZ PEREZ, SALVADOR (responsable); ECHEVARRIA AZA, DIEGO; POMBERO GARCIA, ANA ISABEL; DE PUELLES MARTINEZ DE LA TORRE, EDUARDO; GARCIA LOPEZ, RAQUEL; SANTANA MAJAN, MARIA JOSE |
-| Competencias | **no consta** (el epígrafe «Competencias y resultados de aprendizaje» solo contiene los cuatro resultados, p. 3) |
-| Prerrequisitos | **no consta** |
-| Reparto teoría/práctica por docente | La extracción pierde las columnas de la tabla de profesorado (p. 2): solo el ✓ de «Responsable» es fiable (Salvador Martínez Perez). El resto **no consta** de forma legible. |
+| Responsable | MARTÍNEZ PEREZ, SALVADOR (marcado como responsable, teoría y práctica) |
+| Profesorado | ECHEVARRIA AZA, Diego (teoría) · POMBERO GARCIA, Ana Isabel (teoría y práctica) · DE PUELLES MARTINEZ DE LA TORRE, Eduardo (teoría) · GARCIA LOPEZ, Raquel (teoría y práctica) · SANTANA MAJAN, María José (teoría) |
+| Prerrequisitos, competencias (códigos) | no consta (la sección «Competencias y resultados de aprendizaje», p. 3, solo lista los 4 resultados) |
 
 ## 2. Matriz de alineación constructiva
 
-Resultados de aprendizaje (p. 3, con las erratas de la guía; la app usa el texto corregido de la ficha de rediseño y conserva el literal):
+Resultados de aprendizaje (p. 3):
 
-- **RA 01** «Describir los detalles morfológicos, identifcar con sus nombres y situar en el organismo las estructuras anatómicas.»
-- **RA 02** «Explicar el desarrollo ontogenético de cada órgano y sistema corporal. Entender las bases moleculares de la morfogénesis de las regiones corporales, órganos y sistemas.»
-- **RA 03** «Describir las relaciones anatomofuncionales de los tejidos, los óganos y sistemas, como base para entender la estructrua y función del cuerpo humano.»
-- **RA 04** «Conocer y usar de forma razonada la nómina anatómica»
+- **RA01** «Describir los detalles morfológicos, identifcar con sus nombres y situar en el organismo las estructuras anatómicas.»
+- **RA02** «Explicar el desarrollo ontogenético de cada órgano y sistema corporal. Entender las bases moleculares de la morfogénesis de las regiones corporales, órganos y sistemas.»
+- **RA03** «Describir las relaciones anatomofuncionales de los tejidos, los óganos y sistemas, como base para entender la estructrua y función del cuerpo humano.»
+- **RA04** «Conocer y usar de forma razonada la nómina anatómica»
 
-| RA | Contenidos (temas, p. 3-12) | Actividades (p. 19) | Instrumentos (p. 16-18) |
+| RA | Contenidos (pp. 3-12) | Actividades (pp. 18-19) | Instrumento y peso (pp. 16-18) |
 |---|---|---|---|
-| 01 | Temas 6-17 y 20-31, 37-39 (osteología, miología, artrología, topografía) | Disección + osteología (prácticas 1-3, 5-10) | Test (80 % teoría) y circuito de reconocimiento (80 % práctica) |
-| 02 | Temas 2-6, 8, 11-13, 18 (desarrollo; «ontogenia» en la mayoría de temas de aparato locomotor) | Solo clases magistrales | Solo test; **ningún tema trata las «bases moleculares»** |
-| 03 | Temas 15-17, 19, 24, 27-28, 32-40 (relaciones, biomecánica, consecuencias de lesiones, anatomía funcional) | Seminarios de casos clínicos (solo asociados a U1) | Test + evaluación de seminarios (dentro de la continua práctica) |
-| 04 | Transversal: todos los temas usan terminología sistematizada | Ninguna específica | Ninguno específico; sin tabla de contenido nominal |
+| RA01 | Temas 6-17 y 20-39 (osteología, artrología, miología, topografía) | Prácticas de disección 1-3 y 5-10; osteología | Teoría: test (80 %) + continua (20 %); práctica: circuito en sala (80 %) + continua (20 %) |
+| RA02 | Temas 2-5 (semanas 1-3, derivados de las hojas), 6 (somito), 8, 11-13, 18 (ontogenia) | Clases de teoría | Test teórico (80 %) y continua teórica (20 %) |
+| RA03 | Temas 9, 13, 24, 28, 40 (biomecánica, anatomía funcional) y «consecuencias de su lesión» en 32-34 | Seminarios de casos (1 en total) | Seminarios → continua práctica (parte del 20 %); test |
+| RA04 | Transversal: «Describir sistematizadamente…» en todos los temas | Ninguna específica | Test; circuito práctico («respuestas cortas») |
 
-La columna de contenidos y su asignación a cada RA es una clasificación hecha al analizar los objetivos de cada tema; la guía no la declara (ver hallazgo 2).
+La tabla «Asociación objetivos y unidades» (p. 13) marca ✓ para los cuatro RA en las dos unidades, sin más detalle: **no discrimina nada**.
 
-Hallazgos (cada uno con su sección):
+Hallazgos:
 
-1. **RA 02, mitad «bases moleculares de la morfogénesis»: ni contenido, ni actividad, ni evaluación.** El RA lo exige (p. 3) pero los temas de desarrollo (2-6, p. 4-5) describen fases, hojas y cronología, no genes ni señalización. Declarado sin actividad.
-2. **La asociación objetivos-unidades no discrimina:** «01 ✓ ✓ / 02 ✓ ✓ / 03 ✓ ✓ / 04 ✓ ✓» (p. 13). Los cuatro RA marcados en las dos unidades equivale a no decir nada; no hay RA por tema ni por instrumento.
-3. **Ningún instrumento está vinculado a un RA** (p. 16-18). No se puede saber qué parte del 80 % del examen mide el RA 02 frente al RA 04.
-4. **La anatomía seccional se evalúa pero no se enseña en el temario:** la práctica incluye «4) Anatomía seccional y su correlación en imágenes de exploración y diagnóstico clínico» (p. 17) y el examen usa «imágenes de dichas estructuras» (p. 18), pero ningún tema ni práctica de las listas (p. 4-12) trata imágenes seccionales.
-5. **Metodología declarada sin actividad:** se enumeran «Aprendizaje basado en problemas», «Aprendizaje cooperativo» y «Contrato de aprendizaje» (p. 16), pero las actividades formativas (p. 19) describen solo clases magistrales, prácticas de disección, seminarios y tutorías. No hay actividad donde ocurran el ABP, el trabajo cooperativo ni el contrato.
-6. **La descripción no coincide con el temario:** la «Descripción» (p. 2) habla de «regiones parietales de cabeza, cuello y tronco»; el temario no tiene ni un tema de cabeza y la Unidad 2 entera es extremidad inferior (temas 20-40, p. 8-12), que ocupa 21 de los 40 temas y no aparece en la descripción.
-7. **Numeración de prácticas con hueco:** «PRÁCTICA 3» pasa a «PRACTICA 5» (p. 7 y 13); no existe la práctica 4. Solo hay un seminario («SEMINARIO 1», p. 8) aunque la evaluación continua práctica se apoya en «la evaluación de los seminarios» (p. 18) y no hay seminarios asociados a la Unidad 2.
-8. **Competencias:** la guía no declara ninguna (p. 3). No se puede construir su parte de la matriz.
+1. **RA02 sin contenido molecular.** El RA pide «Entender las bases moleculares de la morfogénesis», pero ningún tema (2-5, pp. 4-5) menciona señalización, genes ni factores de morfogénesis; los objetivos son descriptivos (cronología, hojas, derivados). Un RA que nada enseña puede acabar sin evaluarse.
+2. **Descripción vs. temario.** La «Descripción» (p. 2) anuncia «regiones parietales de cabeza, cuello y tronco», pero el temario (pp. 3-12) no trata la cabeza y dedica la unidad 2 entera a la extremidad inferior (temas 20-40), que la descripción no menciona.
+3. **Anatomía seccional prometida, no programada.** La evaluación práctica incluye «4) Anatomía seccional y su correlación en imágenes de exploración y diagnóstico clínico» (p. 17) y el examen usa «imágenes de dichas estructuras» (p. 18), pero ni los temas ni las prácticas incluyen sesiones de imagen seccional.
+4. **Numeración de prácticas.** Se listan PRÁCTICA 1, 2, 3 (p. 7) y PRACTICA 5 a 10 (p. 13): **no existe la práctica 4** y las U1 solo tienen 3 prácticas frente a 6 en U2. No consta si es una errata o un hueco real.
+5. **Un único seminario.** «SEMINARIO 1» (p. 8) es el único seminario listado, pero la evaluación continua práctica depende de «la evaluación de los seminarios» (p. 18): el instrumento descansa en una sola actividad.
+6. **RA04 (nómina) transversal sin práctica propia.** Se evalúa implícitamente en todo; no hay actividad ni criterio que lo ejercite o mida por separado.
+7. **Metodologías declaradas sin actividad.** Se listan «Aprendizaje cooperativo» y «Contrato de aprendizaje» (p. 16); en «Actividades formativas» (pp. 18-19) no aparece ninguna que las desarrolle (no consta contrato ni rúbrica).
 
 ## 3. Carga real
 
-- 6 ECTS × 25 h = 150 h (el cálculo de 25-30 h/ECTS de la guía **no consta**; es la convención española que se aplica aquí).
-- Cronograma (p. 14-15): 15 semanas con una fila idéntica, «4 4 2 10». La extracción pierde los encabezados y la columna «Unidades didácticas» queda vacía, así que el reparto 4 + 4 + 2 = 10 h/semana (dirigidas, compartidas, autónomas, totales) es una **deducción por suma, no una lectura segura**. Total: 15 × 10 = 150 h, coherente con 6 ECTS.
-- Si la deducción es correcta: 120 h (80 %) dirigidas o compartidas y solo **30 h (20 %) autónomas** para estudiar 40 temas de teoría, osteología y nómina de una asignatura de primer curso. Es un reparto poco realista para aprender vocabulario anatómico, que es tarea de repetición distribuida.
-- **No consta** qué temas, prácticas o seminarios caen en qué semana («Unidades didácticas» vacía), así que no se pueden identificar semanas pico. Con 40 temas en 15 semanas la media es de 2,7 temas por semana.
-- La introducción de la Unidad 1 dice que cada tema «viene numerado para poder ubicarlo (día y hora) en el damero de grado» (p. 3): el damero no forma parte de la guía.
+- 6 ECTS × 25 h = **150 h** (la guía no declara las horas por ECTS: no consta).
+- Cronograma (pp. 14-15): 15 semanas con la misma fila «4 4 2 10» y total 10 h/semana → **150 h**, coherente con 6 ECTS × 25 h. La impresión omite el contenido de la columna «Unidades didácticas» y deja los valores 4 · 4 · 2 · 10; lo más probable es dirigidas 4, compartidas 4, autónomas 2. De ser así, solo **30 h (20 %)** serían trabajo autónomo (15 × 2 h): muy por debajo de lo habitual en una materia básica de primer curso, y el estudio entre sesiones, donde actúa el repaso espaciado, tendría poco espacio reconocido en el cómputo (no consta confirmación).
+- 40 temas de teoría + 9 prácticas + 1 seminario en 15 semanas: **≈ 2,7 temas/semana**, con temas densos (p. ej. tema 36 con arterias, venas y linfáticos del miembro inferior en una sola lección, p. 10). No hay semanas diferenciadas ni picos declarados: el reparto es uniforme en el papel y desigual en el contenido.
+- Teoría 4 ECTS (100 h) y práctica 2 ECTS (50 h): las 9 prácticas y 1 seminario no cubren, en el papel, el 33 % de carga práctica sin saber su duración (no consta).
 
-## 4. Evaluación
+## 4. Evaluación (pp. 16-18)
 
-- Dos partes que «se examinarán por separado y han de aprobarse de forma independiente» (p. 16). Pesos: examen final teórico 80 %, evaluación continua teórica 20 %, examen final práctico 80 %, evaluación continua práctica 20 % (p. 16, 17). Cada parte suma 100 %.
-- **Cómo se combinan las dos partes:** «La nota final será la nota media de las notas obtenidas en ambas partes (siempre que ambas sean superiores a 5)» (p. 16). No dice si la media es simple o ponderada por los 4 + 2 ECTS, y «superiores a 5» deja fuera el 5.0 exacto, que es aprobado en el sistema español.
-- **Evaluación continua vaga:** «notas en pruebas online y/o respuestas durante las clases» (p. 17); «actitud, proactividad y disposición» (p. 18); en la práctica, «actitud del alumno» (p. 17-18). No hay rúbrica, número de pruebas ni peso de cada prueba. «Y/o» no permite saber si habrá pruebas online.
-- **Sin retroalimentación antes de la nota:** no consta cuándo ni cómo recibe feedback el estudiante antes del examen final.
-- **Penalización ambigua:** «penalización de 0.20-0.25 por pregunta mal contestada» (p. 18): un rango, no un valor; el estudiante no puede calcular su estrategia de respuesta.
-- **Recuperación:** se describe con claridad parcial: aprobada la práctica, «se guardará la nota de la parte práctica en las sucesivas convocatorias del año académico» (p. 17); suspendida la práctica, «el alumno tendrá que examinarse de ambas partes» (p. 17). **No consta** la convocatoria extraordinaria por nombre, fechas ni la forma de recuperar la evaluación continua.
-- **Asistencia:** «la realización de las prácticas es obligatorio» (p. 17); **no consta** mínimo de asistencia ni qué ocurre con una falta justificada.
-- Erratas que afectan a la lectura: «La evolución continua» (p. 17, por evaluación), «Los dos partes han de aprobarse» (p. 17).
+| Instrumento | Peso declarado |
+|---|---|
+| Examen final teórico | 80 % de la parte teórica |
+| Evaluación continua teórica | 20 % de la parte teórica |
+| Examen final práctico (sala de disección) | 80 % de la parte práctica |
+| Evaluación continua práctica | 20 % de la parte práctica |
+
+Los pesos suman 100 % **dentro de cada parte**; entre partes: «La nota final será la nota media de las notas obtenidas en ambas partes (siempre que ambas sean superiores a 5)» (p. 16).
+
+Hallazgos:
+
+1. **Umbral ambiguo:** «superiores a 5» excluye el 5,0, que en la práctica universitaria es aprobado. No consta si es «mayor o igual».
+2. **Penalización imprecisa:** «tendrá una penalización de 0.20-0.25 por pregunta mal contestada» (p. 18): un rango, no un valor; el alumnado no sabe qué se aplicará.
+3. **Criterios vagos:** «actitud, proactividad y disposición» (p. 18) y «actitud del alumno» (p. 17) no tienen indicador observable ni rúbrica.
+4. **Evaluación continua teórica abierta:** «notas en pruebas online y/o respuestas durante las clases» (p. 16-17): no consta número de pruebas, fechas, contenidos ni cómo se acumulan. Hay una errata («La evolución continua»).
+5. **Retroalimentación antes de la nota:** no consta ninguna prueba formativa sin nota previa al examen; el feedback depende de lo que cada docente haga.
+6. **Recuperación:** se explica la conservación de la práctica aprobada y «En caso de suspender la parte práctica, el alumno tendrá que examinarse de ambas partes, independientemente de la nota de la parte teórica» (p. 17). No consta la convocatoria extraordinaria ni cuántas convocatorias.
+7. **Examen oral** posible «siempre que el profesor y el alumno estén de acuerdo» (p. 16): sin criterios de cuándo se concede.
 
 ## 5. Ambigüedades
 
-**Resultados de aprendizaje con verbos no observables** (taxonomía de Bloom revisada) y reescritura propuesta (a validar por el responsable; la app **no** modifica los RA, solo los enlaza):
+| RA | Verbo | Observabilidad | Reescritura medible propuesta (para que la valide el responsable) |
+|---|---|---|---|
+| 01 | Describir / identificar / situar | Observable, pero «describir los detalles morfológicos» no fija nivel ni número | «Identificar con su nombre oficial y localizar, en una pieza, un esquema o un corte, las estructuras de la lista mínima de cada región» (Bloom: recordar-aplicar) |
+| 02 | Explicar / **Entender** | «Entender» no es observable; las «bases moleculares» no tienen contenido (ver 2.1) | «Ordenar cronológicamente los eventos del desarrollo y relacionar cada derivado con su hoja o somito de origen» (comprender); lo molecular, a decidir por el responsable |
+| 03 | Describir | Observable | «Predecir el déficit funcional ante la lesión de una estructura dada y justificarlo por sus relaciones» (analizar) |
+| 04 | **Conocer** y usar | «Conocer» no es observable | «Emplear la nómina anatómica correcta (terminología de posición, plano y dirección) al describir una estructura» (aplicar) |
 
-| RA | Verbo débil | Propuesta medible |
-|---|---|---|
-| 02 | «Entender las bases moleculares de la morfogénesis» | Relacionar, ante un esquema del embrión, cada región con la señal o el proceso morfogenético que la origina (nivel Comprender/Analizar) |
-| 04 | «Conocer y usar de forma razonada la nómina anatómica» | Emplear sin error en una descripción oral o escrita los términos de posición, dirección y plano y nombrar con el término oficial una estructura señalada (Recordar/Aplicar) |
-| 03 | «Describir las relaciones anatomofuncionales» | Predecir el déficit motor o sensitivo que resulta de la lesión de una estructura, justificando la relación (Analizar) |
-
-**Otras ambigüedades:** no hay prerrequisitos (p. 1-3); «sujeto anatómico» y «nómina anatómica» no se acompañan de una referencia terminológica; el examen oral posible «siempre que el profesor y el alumno estén de acuerdo» (p. 17) no dice cómo se evalúa ni con qué criterios.
-
-**Bibliografía (p. 15):** Drake y Mitchell (*Gray. Anatomía para estudiantes*), Moore y Persaud (*Embriología clínica*), Ross (*Prometheus, atlas de anatomía*), Rohen y Nebot Cegarra (*Atlas de anatomía humana*) y Loukas y Benninger (*Gray. Guía de disección del cuerpo humano*). **No consta** año, edición, ISBN ni DOI de ninguna: no se puede comprobar su vigencia con Crossref (no hay DOI que consultar) ni saber si el estudiante dispone de la edición vigente. Tampoco figura una referencia de **terminología anatómica oficial**, que es lo que pide el RA 04; no se propone ninguna edición concreta sin que el responsable la confirme.
+Otros: tres erratas en los RA (p. 3: «identifcar», «óganos», «estructrua»); **prerrequisitos** no constan (el tema 1 supone vocabulario básico de planos y ejes); **bibliografía** (p. 15): se citan Drake/Mitchell (*Gray. Anatomía para estudiantes*), Moore/Persaud (*Embriología clínica*), Ross (*Prometheus*), Rohen/Nebot (*Atlas de anatomía humana*) y Loukas/Benninger (*Gray. Guía de disección*) **sin año, edición ni ISBN**, y con puntuación incompleta («Elsevier,.»); no hay DOI que comprobar en Crossref, por lo que no se ha podido verificar la vigencia de las ediciones y no se propone ninguna alternativa.
 
 ## 6. Accesibilidad y equidad
 
-- **No consta** ninguna adaptación para estudiantes con necesidades específicas, ni alternativa a las prácticas de disección o a los exámenes presenciales.
-- La docencia depende de un lugar y un horario: la sala de disección del edificio Severo Ochoa, grupos de hasta 25 que disecan dos cuerpos, y teoría de «grupo único» (p. 19). Quien falte no tiene un sustituto de repaso fuera de aula.
-- Los materiales son «presentaciones pdf» en la web de la UMH (p. 19): no se dice si son accesibles (texto alternativo, lectores de pantalla). La imagen anatómica sin descripción textual es una barrera para quien no ve.
-- El idioma es solo castellano (p. 1); el alumnado internacional no tiene apoyo en otro idioma.
-- El examen oral es posible (p. 17) pero solo por acuerdo, sin criterio de acceso.
+- El material de teoría son «presentaciones pdf» en la web UMH (p. 18): no consta que sean accesibles (texto alternativo, orden de lectura).
+- La práctica exige presencia en la sala de disección con grupos de 25 como máximo (p. 18); no consta adaptación para quien no pueda asistir ni alternativa para quien no pueda manipular el material.
+- La anatomía tridimensional se aprende «en la sala de disección» (p. 17); fuera de ella no hay oferta de práctica, lo que penaliza a quien tenga menos horas de acceso o dependa de horarios. El «damero de grado» (p. 3) fija día y hora de cada tema: no hay flexibilidad.
+- Tutorías «por correo electrónico» y bajo demanda (p. 19): no consta tiempo de respuesta.
+- No constan adaptaciones de examen ni medidas de equidad en la guía.
 
-## 7. Palancas para la práctica de recuperación, el espaciado y el feedback
+## 7. Palancas (dónde rendiría la práctica de recuperación, el espaciado y el feedback)
 
-1. **Nómina anatómica (RA 04) y vocabulario del desarrollo (RA 02):** son aprendizaje de memoria cuyo rendimiento mejora con práctica de recuperación distribuida (ver §Referencias de la app). Hoy solo se evalúa en test (80 %) con penalización, sin práctica previa evaluable ni feedback.
-2. **Reconocimiento sin etiquetas:** el examen práctico es un circuito de identificación sobre «imágenes, piezas y preparaciones» (p. 18), pero los alumnos solo contactan con las piezas en la sala (grupos de 25). Hay una gran brecha entre práctica real y evaluación que una práctica fuera de aula sobre esquemas sin etiquetas puede reducir.
-3. **Relaciones topográficas (triángulo de Scarpa, trayecto inguinal, fosa poplítea, canal calcáneo interno):** temas 15, 17, 25, 28, 30, 37-39, con listas de elementos y planos que se olvidan sin repaso.
-4. **Biomecánica y anatomía funcional (temas 24, 28, 40):** la guía pide «deducir» movimientos que limitan los ligamentos (p. 8-9): requiere práctica de razonamiento con casos, no solo lectura.
-5. **Unidad 2 (21 de 40 temas, 52 % de la teoría)** concentra el mayor volumen; es donde más repaso espaciado ayuda.
+1. **Nómina anatómica (RA04):** 40 temas con decenas de términos cada uno y examen tipo test con penalización → práctica de recuperación espaciada de término ↔ estructura. Sin práctica propia hoy (2.6).
+2. **Embriología y cronología (RA02, temas 2-5):** secuencias (semana → evento) que se olvidan rápido; el espaciado y el orden de eventos encajan bien.
+3. **Reconocimiento sin etiquetas (RA01):** el examen práctico es un circuito de reconocimiento (p. 18) sobre piezas e imágenes, y fuera de la sala no hay práctica equivalente. Esquemas y cortes sin etiquetas con feedback inmediato dan práctica adicional (no sustituyen a la pieza real).
+4. **Razonamiento anatomofuncional (RA03):** seminarios y consecuencias de lesión (temas 32-34, 40) con una sola sesión de seminario; casos con pistas graduadas dan práctica individual.
+5. **Biomecánica** (temas 9, 13, 20, 24, 28, 40): conceptos de ejes y movimientos que requieren ejemplos resueltos.
 
-## Golpe de timón (una sola propuesta)
+## Golpe de timón (decidido con la ficha del responsable)
 
-**Una ruta de práctica de recuperación espaciada y de reconocimiento sin etiquetas, formativa y sin nota, para los RA 01, 03 y 04 y la parte descriptiva del RA 02,** que cubra lo que se evalúa en el 80 % de cada parte (test con penalización y circuito de identificación) y que hoy no tiene práctica fuera de aula:
+**Banco de práctica formativa, sin nota y sin necesidad de clave de IA, con tres modos que atacan lo que la guía no ejercita fuera del aula:** (a) repaso espaciado por RA (nómina, orientación, embriología) con ruta explicable; (b) reconocimiento de estructuras en cortes esquemáticos sin etiquetas, por regiones; (c) casos anatomofuncionales con pistas graduadas que no dan la solución.
 
-- **Problema que ataca:** no hay práctica previa ni feedback antes de un examen que pesa el 80 % de cada parte (p. 16-18); el examen práctico exige reconocer sin etiquetas y la anatomía seccional se evalúa sin enseñarse (p. 17); solo 2 h/semana autónomas (deducción, p. 14).
-- **Cómo se medirá su efecto:** la app no produce evidencia por sí sola. Su efecto se mediría fuera de la app, con comparación de resultados del test y del circuito entre quienes la usan y quienes no, previa aprobación del comité de ética y consentimiento. Aquí no se incluye registro de investigación.
-- **Riesgo principal:** que los ítems, el contenido anatómico de los esquemas y los casos contengan errores. Por eso todo el contenido clínico va marcado «pendiente de revisión por el responsable» hasta que el responsable lo revise, y los esquemas son ilustrativos, no a escala.
+- *Problema que ataca:* RA04 y RA02 sin práctica propia (2.6, 2.1), práctica de reconocimiento solo en sala (p. 18), un único seminario (2.5).
+- *Cómo se medirá el efecto:* eventos locales por ítem y RA (aciertos, intervalos); la evidencia de efecto sobre la nota **no** se mide con la app: requeriría diseño con grupo de comparación y aprobación ética (no se solicita en esta versión).
+- *Riesgo principal:* contenido clínico generado que no ha sido revisado → cada contenido lleva `id`, está marcado «pendiente de revisión por el responsable» y solo el contenido revisado cuenta para el registro de progreso; los esquemas no sustituyen a fotos de piezas ni a TC/RM reales, que el equipo docente podría aportar.

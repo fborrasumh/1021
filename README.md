@@ -1,83 +1,60 @@
-# RutaAnatomIA
+# DiseccIA
 
-Práctica formativa y **sin nota** para la asignatura **1021 ANATOMÍA HUMANA I** (Grado en Medicina. Plan 2024, Universidad Miguel Hernández de Elche): repaso espaciado con ruta explicable, reconocimiento de estructuras en esquemas seccionales sin etiquetas y casos con pistas que no dan la solución. Aplicación web de **un solo fichero** (`index.html`), sin servidor.
+Práctica formativa de **1021 ANATOMÍA HUMANA I** (Grado en Medicina. Plan 2024, Universidad Miguel Hernández de Elche): repaso espaciado, reconocimiento de estructuras en esquemas sin etiquetas y casos anatomofuncionales con pistas graduadas. Aplicación web de un solo fichero (`index.html`), sin servidor.
 
-> **Versión pendiente de revisión por el responsable de la asignatura.** Todas las preguntas, esquemas y casos son contenido generado y están marcados «pendiente de revisión». El aviso se controla con la constante `EN_REVISION` de `index.html`; mientras valga `true` se muestra en la portada en los tres idiomas.
+> **Versión pendiente de revisión por el responsable de la asignatura.** Todo el contenido (preguntas, esquemas, casos, explicaciones) está marcado como pendiente hasta que el responsable lo revise y lo apruebe.
 
-**Idiomas de la interfaz:** español (por defecto), inglés y portugués; selector en la barra superior o `?lang=en` / `?lang=pt` en la URL. Los enunciados y la terminología anatómica están en castellano (idioma de la asignatura); el ejemplo de demostración sí existe en los tres idiomas.
+**Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior o `?lang=en` / `?lang=pt`. La interfaz está traducida; el contenido clínico (preguntas, casos, nombres de estructuras) está en español y se traducirá cuando el responsable lo revise.
 
 ## Qué hace
 
-- **Repaso espaciado (67 preguntas de opción múltiple):** cada pregunta tiene tema de la guía, resultado de aprendizaje (RA), nivel de Bloom y uno de los cinco bloques priorizados en la ficha de rediseño (embriología y cronología, orientación y planos, relaciones topográficas, nómina anatómica y biomecánica). La ruta es determinista y **explica por qué te toca cada pregunta**: diagnóstico inicial (una por bloque), repaso vencido, bloque con menor dominio estimado, o adelantar el repaso más próximo. Los aciertos pasan por cajas (1, 3, 7, 16 y 35 días); un fallo vuelve en unos 10 minutos.
-- **Dominio estimado** por RA y por bloque (modelo tipo Elo con olvido de 30 días de semivida). Es una orientación para estudiar, **no una nota**.
-- **Reconocer sin etiquetas:** 2 esquemas seccionales esquemáticos (cuello y abdomen) con puntos numerados; se nombra la estructura señalada. Cada punto entra en el mismo sistema de repaso espaciado. Los esquemas son **ilustrativos, no a escala** y no sustituyen a un atlas.
-- **Casos con pistas (7):** razonamiento anatomofuncional con tres niveles de pistas locales que no nombran la solución; las opciones erróneas se tachan sin revelar la solución.
-- **IA opcional (con tu propia clave):** reformula la última pista y explica las relaciones tras resolver. **Nunca califica.**
-- **Progreso local:** Word, CSV y copia JSON recuperable.
-- **Panel del profesorado:** cobertura del banco (RA × nivel de Bloom, temas sin ítems), revisión local del contenido, exportación a **Moodle XML, GIFT y CSV**, y carga de material propio (fotos/esquemas con puntos marcados) como paquete JSON validado.
-- **Sin clave y sin red:** repaso, reconocimiento, casos con pistas locales, progreso y descargas funcionan sin clave de IA y sin conexión. Solo la IA necesita red.
+- **Repaso espaciado (RA01, RA02, RA04):** 70 preguntas con solución explicada. Cajas de Leitner con intervalos de 1, 3, 7, 16 y 35 días; un fallo vuelve a la caja 0. La ruta elige (1) el ítem vencido más atrasado, (2) un ítem nuevo del RA con menos dominio y (3) el que vence antes, y **explica por qué** te toca cada uno.
+- **Imágenes sin etiquetas (RA01, RA03):** 14 esquemas vectoriales de cortes por regiones (dorso, cuello, tórax, abdomen, muslo, pierna, rodilla, pie, diafragma, pelvis). Una flecha señala una estructura; tras responder aparece la lista de estructuras del esquema. Son dibujos simplificados hechos para esta app: no sustituyen a fotos de piezas ni a TC/RM reales, que el equipo docente podrá aportar.
+- **Casos con pistas (RA03):** 13 casos anatomofuncionales con tres pistas graduadas que no dan la solución y explicación de las relaciones.
+- **Progreso:** dominio por RA (media móvil con olvido, vida media 21 días). Solo cuenta el contenido ya revisado.
+- **IA opcional y formativa** (OpenAI, Google Gemini o Anthropic Claude, con la clave de cada estudiante, que se guarda solo en su navegador; no hay IA local): una pista extra en los casos y un consejo de estudio. **Nunca corrige ni pone nota.**
+- **Panel del profesorado → Revisión:** lista todos los contenidos con su solución, filtros por estado y tipo, progreso «n de N revisados» y los botones Revisado / Corregir (nota obligatoria) / Retirar / Pendiente. Las decisiones se guardan en IndexedDB y se pueden **enviar** (POST) o descargar como JSON. Exporta el banco a GIFT (Moodle).
 
-## Qué comprueba el código (y qué hace la IA)
+## Qué comprueba el código (y qué no la IA)
 
-La IA **propone**, el código **comprueba**:
+- La corrección de todas las preguntas, el calendario de repaso, el dominio y el progreso son código determinista: funcionan **sin clave y sin red**.
+- Pistas de la IA: la IA no recibe las opciones ni la solución; el código descarta las frases que nombran la solución o indican una opción y, si no queda nada, da la siguiente pista local.
+- Consejo de la IA: el código comprueba que la cita aparece literalmente en la guía, que el recuento de respuestas y aciertos coincide con el suyo y que el RA prioritario coincide con el que él calcula; lo que no coincide se marca ⚠.
 
-- **Corrección:** toda pregunta, punto y caso se corrige por código, nunca por IA.
-- **Pistas de la IA:** no recibe las opciones ni la solución; el código elimina de su respuesta las frases que nombran la solución (nombre completo o una palabra exclusiva de ella) o indican «la opción X», y las que contienen calificaciones.
-- **Explicación de relaciones:** cada relación lleva una cita literal de los objetivos del tema de la guía; el código **verifica la cita** contra el texto, **recuenta** las relaciones verificadas (gana el código sobre lo que declare la IA), descarta la explicación si cita una respuesta distinta de la correcta, elimina notas/porcentajes y señala cifras que no estén en el caso ni en la guía. La cita comprueba que el aspecto procede de la guía, no que la afirmación clínica sea correcta.
-- **Paquetes del profesorado:** se validan (formato, ids, tema 1-40, RA, opciones distintas, imágenes solo `data:image` PNG/JPEG/WebP ≤ 1,5 MB) antes de aceptarse.
+## Revisión de contenidos
 
-## Privacidad
+Cada contenido tiene un `id` estable (`item-04-01`, `img-03`, `caso-07`…) que no cambia entre versiones. `REVISABLES` se genera a partir de los datos y `revision.json` (junto a `index.html`) lleva el estado de cada `id`: **revisado** (se muestra normal), **pendiente** (se muestra con la etiqueta «Pendiente de revisión por el responsable» y no cuenta para el progreso), **corregir** y **retirado** (no se muestran). Si `revision.json` no se puede leer (sin red o abierta como fichero), todo cuenta como pendiente. Para regenerar el fichero tras añadir contenido: `python3 tests/gen_revision.py`.
 
-- Todo se guarda en el navegador (IndexedDB) y **no se envía a nadie**. No hay registro de investigación, ni cuentas, ni analítica remota.
-- La clave de IA se guarda solo en este navegador (localStorage) y se envía únicamente al proveedor elegido (OpenAI, Google Gemini o Anthropic Claude). **No hay IA local.** Cada estudiante usa y paga la suya.
-- Solo si pides una pista o explicación con IA sale hacia el proveedor el enunciado del caso (y, para la explicación, el fragmento de la guía y la respuesta correcta), con datos personales enmascarados, tras un aviso previo con muestra y casilla de confirmación.
-- No escribas datos identificables ni de pacientes reales en ningún campo.
+## Privacidad y límites
 
-## Límites (léelos)
+- El progreso, las decisiones de revisión y la clave de IA se guardan solo en el navegador. A la IA solo sale lo que la persona pide, sin su nombre y tras un aviso previo con muestra.
+- Contenido generado con ayuda de IA y **sin revisar**: puede contener errores. Los esquemas son simplificados.
+- No hay registro de investigación ni exportación para estudios (sin comité de ética). La exportación del registro personal es voluntaria y anonimizada.
+- No hay LTI, SSO ni servidor. No se ha probado con claves de IA reales.
+- No se evalúa a nadie: no se ha decidido si habrá pruebas online puntuables (pendiente en la ficha).
 
-- **Contenido pendiente de revisión.** Los ítems, casos y esquemas los ha generado el sistema a partir de los objetivos de la guía y de conocimiento anatómico general; **ningún contenido ha sido revisado por el responsable**. Pueden contener errores.
-- El **RA 02** incluye las «bases moleculares de la morfogénesis», que no tienen ningún tema en la guía: el banco no las cubre. Los temas sin ítems se listan en el panel (9 de 40 temas en esta versión).
-- No hay imágenes reales (fotos de piezas, imágenes seccionales de TC/RM, modelos 3D): la ficha indica que el equipo docente «podría facilitar» este material, aún por concretar. Mientras tanto hay dos esquemas ilustrativos y la opción de cargar material propio.
-- **No puntúa:** la ficha deja sin decidir si habrá pruebas online puntuables y con qué porcentaje. La app no emite notas y la IA tampoco.
-- La revisión que se marca en el panel afecta **solo a ese navegador**; para llegar al alumnado debe incorporarse al banco (`tools/banco.py`) y publicarse una versión nueva. El panel no tiene contraseña.
-- La app no produce «evidencia de aprendizaje» por sí sola. Medir su efecto exige diseño, comité de ética (OEP en la UMH), consentimiento y RGPD; aquí no se incluye registro de eventos ni exportación de datos de investigación.
-- No hay LTI, SSO ni analítica centralizada: necesitarían servidor.
-- Accesibilidad: se verificó con axe-core (reglas WCAG 2.0/2.1/2.2 A y AA) y con prueba de teclado; se aplican de forma práctica algunos criterios AAA (sin límites de tiempo, objetivos táctiles ≥ 44 px, foco visible) pero **no se declara conformidad AAA**. No se probó con lector de pantalla real.
+## Adopción por otra universidad
 
-## Fundamento de las técnicas (referencias con DOI comprobado en Crossref)
+Cambia `src/curriculum.js` (RA y temas), los datos de `src/datos-*.js` y `app.json`; ejecuta `python3 build.py` y `python3 tests/gen_revision.py`.
 
-- Roediger, H. L. y Karpicke, J. D. (2006). Test-enhanced learning. *Psychological Science, 17*(3), 249-255. https://doi.org/10.1111/j.1467-9280.2006.01693.x
-- Cepeda, N. J. et al. (2006). Distributed practice in verbal recall tasks. *Psychological Bulletin, 132*(3), 354-380. https://doi.org/10.1037/0033-2909.132.3.354
-- Dunlosky, J. et al. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4-58. https://doi.org/10.1177/1529100612453266
+## Pruebas
 
-## Estructura y adopción por otra asignatura
-
+```bash
+python3 build.py && node --check all.js
+node tests/test_nucleo.js
+NODE_MODULES=/tmp/nm/node_modules python3 tests/test_app.py   # Playwright, IA simulada, axe-core
 ```
-src/curriculum.js   currículo como DATOS (RA, temas con su texto literal, pesos, ítems, casos, esquemas); generado
-src/nucleo.js       lógica pura: espaciado, dominio, ruta, filtros de la IA, paquetes, exportación
-src/ui.js           interfaz        src/i18n.js  diccionarios en/pt (generado)
-tools/              banco.py (ítems/casos/esquemas), gen_curriculum.py, traducciones.py, gen_i18n.py
-tests/              logic_test.js (Node) · app_test.py y a11y_test.py (Playwright, IA simulada)
-AUTOPSIA.md         análisis crítico de la Guía Docente (con página de cada hallazgo)
-```
-
-Para adaptar la app a otra asignatura: sustituir la guía y la ficha de entrada, reescribir `tools/banco.py`, ejecutar `python3 tools/gen_curriculum.py <guia.txt> <ficha.json> src/curriculum.js`, traducir con `tools/traducciones.py` + `python3 tools/gen_i18n.py` y montar con `python3 build.py` (genera `index.html` y `all.js`; comprobar con `node --check all.js`). El esqueleto viene de `forja-app-builder`.
 
 ## Autoría
 
-SALVADOR MARTÍNEZ PEREZ (Universidad Miguel Hernández de Elche) y Fernando Borrás Rocher (Universidad Miguel Hernández de Elche).
+SALVADOR MARTÍNEZ PEREZ (Universidad Miguel Hernández de Elche, ORCID [0000-0002-9320-4103](https://orcid.org/0000-0002-9320-4103)) y Fernando Borrás Rocher (Universidad Miguel Hernández de Elche, ORCID [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)).
+
 A partir de la ficha de rediseño de SALVADOR MARTÍNEZ PEREZ (programa MedicinIA).
-
-ORCID: SALVADOR MARTÍNEZ PEREZ [0000-0002-9320-4103](https://orcid.org/0000-0002-9320-4103) · Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)
-
-La conformidad con la licencia MIT y con la coautoría consta como confirmada por el responsable en la ficha de rediseño. Los roles CRediT de cada autor los fijan los autores al publicar.
-
-**Licencia de los contenidos:** MIT es una licencia de software. Para los contenidos pedagógicos (preguntas, casos, esquemas) se suele preferir CC BY 4.0; lo decide el responsable. Si no decide otra cosa, rige MIT para todo.
 
 ## Cómo citar
 
-Martínez Perez, S. y Borrás Rocher, F. (2026). *RutaAnatomIA* (v1.0.0) [Software]. (DOI en trámite al publicar). Véase [CITATION.cff](CITATION.cff).
+MARTÍNEZ PEREZ, S. y Borrás Rocher, F. (2026). *DiseccIA* (v1.0.0) [Software]. Ver `CITATION.cff`. (DOI pendiente.)
 
 ## Licencia
 
-MIT. Véase [LICENSE](LICENSE).
+MIT. Véase [LICENSE](LICENSE). El contenido pedagógico es software de ejemplo pendiente de revisión; el responsable decidirá si lo publica con otra licencia (p. ej. CC BY 4.0).

@@ -1,38 +1,50 @@
-# Informe de construcción · RutaAnatomIA (1021 ANATOMÍA HUMANA I)
-
-Estado: **versión pendiente de revisión por el responsable de la asignatura** (`const EN_REVISION = true;` en `index.html`, con aviso visible en la portada en es/en/pt). No se ha publicado nada ni se ha tocado git.
+# Informe · DiseccIA (1021 ANATOMÍA HUMANA I)
 
 ## Qué hace la app
-Un solo `index.html` (≈ 0,30 MB), interfaz en español (por defecto), inglés y portugués, sin IA local; solo proveedores en la nube con la clave de cada estudiante. Práctica **formativa y sin nota**:
+Un `index.html` (256 kB) con tres modos de práctica formativa y sin nota, más el panel de revisión del responsable:
 
-- **Repaso espaciado** (patrón «repetición espaciada y banco adaptativo» de la ficha): 67 preguntas con tema, RA, nivel de Bloom y uno de los cinco bloques priorizados (embriología y cronología, orientación y planos, relaciones topográficas, nómina anatómica, biomecánica). Ruta determinista y explicable (diagnóstico inicial → repasos vencidos → bloque con menor dominio → adelantar). Cajas de 1/3/7/16/35 días; un fallo repite en ~10 min. Dominio por RA y por bloque con olvido (semivida 30 días).
-- **Reconocer sin etiquetas** (patrón «diagnóstico por imagen»): 2 esquemas seccionales ilustrativos (cuello, abdomen; 8 y 9 puntos) integrados en el mismo sistema de repaso. Carga de **material propio** (fotos/esquemas con puntos) como paquete JSON validado, porque la ficha deja pendiente qué imágenes aportará el equipo docente.
-- **Casos con pistas** (patrón «tutor de pistas que no da la solución»): 7 casos, 3 niveles de pistas locales, opciones erróneas tachadas, solución tras 2 fallos. IA opcional para reformular una pista y explicar relaciones.
-- **Progreso** (Word, CSV, copia JSON recuperable) y **panel del profesorado** (cobertura RA × Bloom, temas sin ítems, revisión local, exportación Moodle XML/GIFT/CSV, analítica local de ítems, carga de paquetes).
-- Decisiones: sin registro de investigación (no hay comité de ética), sin envío de datos del alumnado; usuarios = alumnado + panel del profesorado; solo se construyeron puntos de la ficha con decisión «acepto» (los cinco puntos críticos, la práctica sin etiquetas/recorridos/imágenes seccionales, los tres patrones, la evaluación formativa sin nota y el material propio).
-- Ficheros: `index.html`, `README.md`, `LICENSE` (MIT), `CITATION.cff`, `AUTOPSIA.md` (Fase 0, 8 hallazgos con página; citas literales comprobadas por código), `INFORME.md`, `src/` (curriculum.js generado desde la guía, nucleo.js, ui.js, i18n.js), `tools/` (banco y generadores) y `tests/`.
+| Patrón | Contenido | Mínimo exigido | RA |
+|---|---|---|---|
+| Repaso espaciado (`repaso`) | 70 preguntas con solución explicada | 60 (≥ 8 por RA 01, 02, 04) | 01: 24 · 02: 24 · 04: 22 |
+| Imágenes sin etiquetas (`imagen`) | 14 esquemas vectoriales de cortes | 12 (≥ 3 por RA 01 y 03) | 01: 7 · 03: 7 |
+| Casos con pistas (`tutor`) | 13 casos con 3 pistas graduadas | 12 (≥ 3 en RA 03) | 03: 13 |
 
-## Qué comprueba el código (y qué hace la IA)
-- Toda corrección (preguntas, puntos de esquema, casos) es por código y funciona **sin clave y sin red**. La IA nunca califica.
-- Pistas de IA: no recibe opciones, solución ni texto de la guía (que nombra la solución); el código elimina frases que nombran la solución (nombre completo o palabra exclusiva), «la opción X» y calificaciones; si no queda nada, avisa y se usa la pista local.
-- Explicación de IA (tras resolver): citas literales de los objetivos del tema comprobadas con `esFiel`; **recuento de relaciones verificadas por el código** (gana sobre lo declarado por la IA); descarta la explicación si cita una respuesta distinta de la correcta; elimina notas/porcentajes; señala cifras ajenas. Todo marcado «pendiente de revisión por el responsable». Límite: la cita prueba procedencia de la guía, no verdad clínica.
-- Paquetes del profesorado validados (formato, ids, tema 1-40, RA, opciones distintas, solo `data:image` PNG/JPEG/WebP ≤ 1,5 MB). Copia de progreso JSON validada al importar.
-- CSP sin orígenes de CDN (no se leen ficheros); solo OpenAI, Gemini y Anthropic para la IA; aviso previo con muestra antes del primer envío.
+Total: **97 contenidos revisables**, cada uno con `id` estable (`item-04-01`, `img-03`, `caso-07`…), listados en `REVISABLES` (generado desde los datos) y en `revision.json` (todos «pendiente»). `python3 .fabrica/scripts/fabrica.py minimos --dir app --entrada entrada` → «mínimos de contenido cumplidos».
+
+Otras funciones: ruta explicable del repaso (vencido → nuevo del RA con menos dominio → adelanto), dominio por RA con olvido, progreso, IA opcional (pista en los casos y consejo de estudio; clave del estudiante; sin IA local), registro personal descargable y anonimizado, panel del profesorado (revisión, envío, descarga JSON, exportación GIFT). Idiomas es/en/pt para la interfaz.
+
+## Qué comprueba el código (no la IA)
+- Corrección de todas las preguntas, calendario de repaso, dominio y progreso: determinista, sin red y sin clave.
+- Solo cuenta para el progreso el contenido en estado «revisado»; «pendiente» se ve con etiqueta y nunca cuenta; «corregir» y «retirado» no se muestran.
+- Pistas de IA: la IA no recibe opciones ni solución; se descartan las frases que nombran la solución (términos tabú, con límites de palabra para los cortos como «L5») o señalan una opción; si no queda nada, se da la pista local siguiente.
+- Consejo de IA: cita comprobada literalmente contra la guía, recuento de respuestas/aciertos y RA prioritario contrastados con el cálculo del propio código; lo que no coincide se marca ⚠.
+- El envío de la revisión valida nombre, correo `@umh.es` y que no haya «corregir» sin nota; traduce los errores `correo`, `responsable`, `sin_ficha`, `limite` y `datos`.
 
 ## Pruebas pasadas
 - `python3 build.py` y `node --check all.js`: sin errores.
-- `node tests/logic_test.js`: **TODO OK** (currículo coherente con la guía; determinismo de la ruta; cajas e intervalos; dominio y olvido; cobertura; filtro de chivatazos; **cita inventada** y **recuento erróneo** detectados; notas eliminadas; paquetes válidos/maliciosos; Moodle XML y GIFT).
-- `tests/app_test.py` (Playwright, IA simulada de OpenAI): **TODO OK**. Incluye: línea `EN_REVISION` exacta, aviso en los 3 idiomas, autores/ORCID en orden, CSP, `faltan_traducciones() == []`, idioma persistente, ejemplo sin clave en es/en/pt (sesión + caso + explicación simulada verificada) sin tocar el progreso real, ruta con motivo, persistencia tras recargar, viaje en el tiempo (repasos vencidos), esquema sin etiquetas, pistas de IA con chivatazo filtrado, **cita inventada y recuento erróneo en la explicación de la IA**, explicación con nota eliminada, error de saldo traducido, Word (abierto con python-docx, también con CDN bloqueado), CSV, copia JSON, panel, paquetes, sin errores de página, sin desborde horizontal en móvil (3 idiomas × 6 pantallas).
-- `tests/a11y_test.py`: **TODO OK**. axe-core (WCAG 2.0/2.1/2.2 A y AA): 0 infracciones en 3 idiomas × 10 escenas × 3 ventanas; repaso completo solo con teclado y foco al botón «Siguiente»; objetivos táctiles ≥ 44 px; sin temporizadores; **sin red** (`set_offline`): repaso, reconocimiento, casos con pistas locales, progreso y descargas; **gama baja** (CPU ×4 + móvil): primera pantalla útil ≈ 0,25 s y primera pregunta ≈ 1,5 s (presupuesto: 3 s).
-- Correcciones que surgieron de las pruebas: contraste (texto de ayuda, pie, botón primario), nombres accesibles del stepper y del logo, orden de foco tras comprobar, guardado inmediato tras responder.
+- `node tests/test_nucleo.js`: 231 comprobaciones (ids únicos y con formato, 4 opciones distintas y explicación en cada ítem, barajado estable y sin sesgo de posición, cajas de Leitner, ruta determinista, dominio, filtro de la IA, verificación del consejo, y que ninguna pista local contiene los términos tabú de su caso).
+- `tests/test_app.py` (Chromium con Playwright, IA simulada de OpenAI, servidor HTTP local, sin red real): **101 comprobaciones, 0 fallos**:
+  - línea exacta `const EN_REVISION = true;`, aviso visible en es/en/pt, CSP (`connect-src 'self'` permite `revision.json`, bloquea otros orígenes), sin claves en el HTML, sin errores de página;
+  - `i18nFaltan()` = `[]` (sin traducciones pendientes);
+  - IA simulada **con cita inventada, recuento erróneo (99/98) y RA distinto**: los tres se marcan ⚠; pista de IA con «la respuesta es la B» (se filtra la frase) y con el nombre del nervio (se descarta y se da la pista local); a la IA no salen opciones ni solución, ni la clave en el cuerpo; aviso previo con muestra;
+  - `revision.json` simulado: «retirado» y «corregir» no se muestran ni se ofrecen en el repaso; «pendiente» lleva etiqueta y no cuenta; «revisado» sin etiqueta y cuenta; sin `revision.json` (petición abortada) todo es pendiente y el panel lo avisa;
+  - panel de revisión: lista los 97, filtros por estado y tipo, «n de N revisados», «corregir» sin nota se rechaza, las decisiones persisten tras recargar (IndexedDB);
+  - envío interceptado: un POST con `Content-Type: text/plain;charset=utf-8`, cuerpo `{"formato":"revision/1","codigo":"1021","responsable":{nombre,correo},"items":[{id,estado,nota}]}` para los 97 ids; correo no `@umh.es` rechazado sin enviar; los cinco errores del servidor se traducen (es y en); descarga JSON alternativa;
+  - sin red (`set_offline`): repaso, casos y progreso siguen funcionando; móvil 390 px sin desborde horizontal (repaso, imágenes, panel); manejo con teclado (Enter sobre una opción);
+  - accesibilidad con **axe-core** (WCAG 2.0/2.1/2.2 A y AA) en las 6 pantallas × 3 idiomas, estados respondidos y modal de IA: 0 infracciones (se corrigieron contraste y nombres accesibles del stepper en el CSS de la app);
+  - gama baja: CPU ×4 (CDP), primera pantalla útil 0,65 s; HTML 256 kB (< 1,5 MB);
+  - exportación GIFT con las 70 preguntas.
 
-## Qué quedó sin probar o sin resolver
-- **Contenido anatómico sin revisar** (67 ítems, 7 casos, 2 esquemas): lo generó el sistema; los esquemas son aproximados y no a escala. Es el riesgo principal.
-- Nunca se probó con **claves ni modelos reales** (solo IA simulada); no se verificó el comportamiento real de los tres proveedores con estos prompts. El desplegable de modelos viene de Forja y no se re-probó aquí.
-- **Sin lector de pantalla real**; axe no detecta todo. No se afirma AAA; solo se aplican criterios AAA prácticos (sin límites de tiempo, objetivos táctiles grandes, foco visible).
-- Solo Chromium; no Safari/Firefox ni dispositivos reales. La gama baja es una emulación de CPU.
-- Contenido en castellano también en las interfaces en/pt (solo el ejemplo está traducido); las traducciones en/pt de la interfaz no las ha revisado una persona nativa.
-- Sin imágenes reales (fotos, TC/RM, 3D): pendiente de que el equipo docente las concrete. Sin pruebas puntuables: la ficha deja sin decidir si habrá y con qué porcentaje.
-- 9 de 40 temas sin ítems; el **RA 02 («bases moleculares de la morfogénesis») no está cubierto**, porque la guía no tiene ningún tema que lo trate.
-- No se midió el efecto sobre el aprendizaje ni se recogen datos; medirlo exigiría comité de ética, consentimiento y diseño con comparación.
-- Conformidad MIT: consta confirmada por el responsable en la ficha; no hay constancia específica de Fernando Borrás Rocher. `CITATION.cff` usa la URL/repositorio estándar de la fábrica y sin DOI; la fábrica debe regenerarlo al publicar. No se hizo ninguna publicación.
+## Qué quedó sin probar o es limitado
+- **No se probó con claves reales** de OpenAI/Gemini/Claude ni con el Apps Script real (todo interceptado). El envío usa el POST de la especificación; no se comprobó la respuesta real del servidor.
+- El **contenido clínico no está revisado**: se escribió a partir del temario de la guía y debe validarlo el responsable (hay ítems de detalle discutible, p. ej. cronologías y niveles vertebrales, y los esquemas son simplificaciones).
+- Los **esquemas no son imágenes reales**: son dibujos vectoriales sin etiquetas con una flecha; no hay fotos de piezas ni TC/RM (la ficha dice que el equipo docente «podría facilitarlas»; está pendiente).
+- El **contenido clínico está solo en español** (la interfaz sí está en es/en/pt); la IA responde en el idioma elegido, pero las preguntas, casos y nombres de estructuras no se han traducido.
+- AAA: no se afirma. Solo se verificó WCAG 2.2 AA con axe (que no cubre todo: no se probó con lector de pantalla real ni se midió el contraste 7:1).
+- `Content-Type: text/plain` + Apps Script: el navegador sigue la redirección 302; no probado contra el despliegue real. No se probó Safari/Firefox.
+- No hay registro de investigación (decisión: sin comité de ética) ni exportación para estudios; no hay evidencia de efecto sobre el aprendizaje.
+- Pendiente de la ficha (no resuelto aquí): si habrá pruebas online puntuables y qué peso tendrían; la app es práctica formativa sin nota.
+- No se ha publicado, ni creado repositorio, ni tocado git. `CITATION.cff` sin `doi`, `url` ni `repository-code` (los añade la publicación). Si se mantiene MIT para los contenidos pedagógicos es decisión del responsable (la licencia MIT es de software).
+
+## Autopsia
+`AUTOPSIA.md` (Fase 0): hallazgos con página de la guía, incluidos RA02 sin contenido molecular, descripción vs. temario (sin cabeza; unidad 2 no anunciada), práctica 4 inexistente, un único seminario, umbral «superiores a 5», penalización 0,20–0,25 imprecisa y solo 30 h autónomas de 150.

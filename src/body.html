@@ -1,6 +1,6 @@
 <div class="topbar">
   <div class="tb-in">
-    <button class="logo" id="goHome" type="button"><span class="anv"><svg class="i"><use href="#i-compass"/></svg></span><span>RutaAnatom<em>IA</em></span></button>
+    <button class="logo" id="goHome" type="button"><span class="anv"><svg class="i"><use href="#i-bulb"/></svg></span><span>Disecc<em>IA</em></span></button>
     <nav class="stepper" id="stepper" aria-label="Pasos" data-i18n-attr="aria-label:Pasos"></nav>
     <div class="tb-tools"><div class="tb-lang" id="langBox"><select id="selLang" class="tb-sel" aria-label="Idioma" data-i18n-attr="aria-label:Idioma"></select></div><button class="tb-btn" id="btnIA" type="button"><svg class="i"><use href="#i-key"/></svg><span class="lbl" data-i18n="IA">IA</span></button><button class="tb-btn" id="btnHelp" type="button"><svg class="i"><use href="#i-help"/></svg><span class="lbl" data-i18n="Ayuda">Ayuda</span></button></div>
   </div>
@@ -8,14 +8,13 @@
 </div>
 
 <main id="app">
-<!-- 0 · INICIO -->
 <section class="screen" data-step="0">
   <div class="hero">
-    <p class="eyebrow" data-i18n="hero.eyebrow">1021 Anatomía Humana I · Grado en Medicina · Universidad Miguel Hernández de Elche</p>
-    <h1 data-i18n="hero.h1">Recorre el cuerpo humano <em>sin etiquetas</em>: repasa, reconoce y razona</h1>
-    <p class="lede" data-i18n="hero.lede">Práctica formativa y sin nota para Anatomía Humana I: repaso espaciado con una ruta que te explica por qué te toca cada pregunta, esquemas seccionales sin etiquetas por regiones y casos con pistas que no dan la solución. Todo lo evaluable se corrige por código y funciona sin clave de IA.</p>
-    <p class="aviso ra-rev" id="avisoRev" role="note" hidden><b data-i18n="s.en_revision">Versión pendiente de revisión por el responsable de la asignatura</b></p>
-    <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-play"/></svg><span data-i18n="s.empezar">Empezar</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-eye"/></svg><span data-i18n="s.ejemplo">Ver un ejemplo</span></button></div>
+    <p class="eyebrow" data-i18n="hero.eyebrow">Anatomía Humana I (1021) · Grado en Medicina · Universidad Miguel Hernández de Elche</p>
+    <h1 data-i18n="hero.h1">Practica anatomía <em>antes de entrar en la sala de disección</em></h1>
+    <p class="lede" data-i18n="hero.lede">Repaso espaciado de nómina anatómica, orientación y embriología; reconocimiento de estructuras en cortes sin etiquetas; y casos anatomofuncionales con pistas graduadas. Todo funciona sin clave de IA y sin nota: la IA solo explica.</p>
+    <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-play"/></svg><span data-i18n="s.empezar">Empezar</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-eye"/></svg><span data-i18n="s.ejemplo">Probar una pregunta</span></button></div>
+    <p class="aviso fa-revaviso" id="avisoRev" role="note" data-i18n="rev.aviso">Versión pendiente de revisión por el responsable de la asignatura</p>
     <p class="fa-inicio" id="inicioProj"></p>
     <div class="fa-autores"><span class="fa-autores-cap" data-i18n="Realizada entre">Realizada entre</span>
       <div class="fa-autor"><span class="fa-av" style="--c:#E4572E">SM</span><div><b>SALVADOR MARTÍNEZ PEREZ</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-9320-4103" target="_blank" rel="noopener">ORCID 0000-0002-9320-4103</a></div></div><span class="fa-x">×</span>
@@ -24,50 +23,58 @@
   </div>
   <h2 class="sec-title" data-i18n="Cómo funciona">Cómo funciona</h2>
   <div class="journey" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-    <div class="jstop" style="--c:#6B4FD8"><span class="jn">1</span><div class="ji"><svg class="i"><use href="#i-refresh"/></svg></div><b data-i18n="s.j1b">Repasas con ruta</b><span data-i18n="s.j1s">Preguntas con repetición espaciada: la app te dice por qué te toca cada una.</span></div>
-    <div class="jstop" style="--c:#E4572E"><span class="jn">2</span><div class="ji"><svg class="i"><use href="#i-target"/></svg></div><b data-i18n="s.j2b">Reconoces sin etiquetas</b><span data-i18n="s.j2s">Esquemas seccionales por regiones: nombra la estructura señalada.</span></div>
-    <div class="jstop" style="--c:#0E8C7A"><span class="jn">3</span><div class="ji"><svg class="i"><use href="#i-bulb"/></svg></div><b data-i18n="s.j3b">Razonas con pistas</b><span data-i18n="s.j3s">Casos anatomofuncionales con pistas que no dan la solución.</span></div>
+    <div class="jstop" style="--c:#6B4FD8"><span class="jn">1</span><div class="ji"><svg class="i"><use href="#i-cards"/></svg></div><b data-i18n="s.j1b">Repaso espaciado</b><span data-i18n="s.j1s">Preguntas de nómina, orientación y embriología; la ruta te explica por qué te toca cada una.</span></div>
+    <div class="jstop" style="--c:#E4572E"><span class="jn">2</span><div class="ji"><svg class="i"><use href="#i-eye"/></svg></div><b data-i18n="s.j2b">Imágenes sin etiquetas</b><span data-i18n="s.j2s">Reconoce estructuras en esquemas de cortes, por regiones, y comprueba tu respuesta.</span></div>
+    <div class="jstop" style="--c:#0E8C7A"><span class="jn">3</span><div class="ji"><svg class="i"><use href="#i-bulb"/></svg></div><b data-i18n="s.j3b">Casos con pistas</b><span data-i18n="s.j3s">Casos anatomofuncionales con pistas graduadas que no te dan la solución.</span></div>
   </div>
   <h2 class="sec-title" data-i18n="Dónde va cada cosa">Dónde va cada cosa</h2>
   <div class="zonas"><div class="zona l"><h4 data-i18n="Siempre en tu ordenador">Siempre en tu ordenador</h4><ul data-i18n="s.zl">
-<li>Tu progreso y tus respuestas, guardados en este navegador</li><li>Tu clave de IA, si la usas</li><li>La corrección de preguntas, esquemas y casos, que hace el código</li></ul></div>
+<li>Tus respuestas y tu progreso, guardados en este navegador</li><li>Tu clave de IA</li><li>La corrección de todas las preguntas: no necesita IA</li></ul></div>
     <div class="zona n"><h4 data-i18n="Sale hacia tu proveedor de IA">Sale hacia tu proveedor de IA</h4><ul data-i18n="s.zn">
-<li>Solo si pides una pista o una explicación con IA: el enunciado del caso y un fragmento de la guía</li><li>Antes del primer envío ves lo que sale</li><li>La IA nunca pone nota</li></ul></div></div>
-  <p class="help" style="margin-top:14px"><button class="btn btn-ghost btn-sm" id="btnProf" type="button"><svg class="i"><use href="#i-users"/></svg><span data-i18n="s.prof">Panel del profesorado</span></button></p>
+<li>Solo si pides ayuda a la IA: el caso o tus cifras de práctica, sin tu nombre</li><li>Antes del primer envío ves lo que sale</li></ul></div></div>
+  <div class="actions" style="margin-top:18px"><button class="btn btn-ghost" id="btnProf" type="button"><svg class="i"><use href="#i-users"/></svg><span data-i18n="Panel del profesorado">Panel del profesorado</span></button></div>
 </section>
 
 <!-- 1 · REPASO -->
 <section class="screen" data-step="1">
-  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-refresh"/></svg></div><div><p class="sh-step" data-i18n="s.paso1">Paso 1 de 4</p><h2 data-i18n="s.repaso">Repaso espaciado</h2><p class="sh-lede" data-i18n="s.repaso.lede">Responde primero y comprueba después: recordar sin mirar fija mejor que releer. La ruta se recalcula tras cada respuesta.</p></div></header>
-  <div id="repaso"></div>
+  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-cards"/></svg></div><div><p class="sh-step" data-i18n="s.paso1">Repaso espaciado</p><h2 data-i18n="Repaso">Repaso</h2><p class="sh-lede" data-i18n="s.rep.lede">Responde, mira la explicación y la app programa cuándo volver a verlo. No hay nota: es práctica.</p></div></header>
+  <div class="card"><div class="field" style="max-width:340px"><label for="repRA" data-i18n="Resultado de aprendizaje">Resultado de aprendizaje</label><select id="repRA"></select></div><div id="repStats" class="help" role="status"></div></div>
+  <div class="card" id="repBody" aria-live="polite"></div>
 </section>
 
-<!-- 2 · RECONOCER -->
+<!-- 2 · IMÁGENES -->
 <section class="screen" data-step="2">
-  <header class="sh" style="--c:#E4572E"><div class="sh-ico"><svg class="i"><use href="#i-target"/></svg></div><div><p class="sh-step" data-i18n="s.paso2">Paso 2 de 4</p><h2 data-i18n="s.reconocer">Reconocer sin etiquetas</h2><p class="sh-lede" data-i18n="s.reconocer.lede">Esquemas seccionales por regiones. Cada punto numerado señala una estructura: dile a la app cuál es.</p></div></header>
-  <div id="imagenes"></div>
+  <header class="sh" style="--c:#E4572E"><div class="sh-ico"><svg class="i"><use href="#i-eye"/></svg></div><div><p class="sh-step" data-i18n="s.paso2">Reconocimiento</p><h2 data-i18n="Imágenes sin etiquetas">Imágenes sin etiquetas</h2><p class="sh-lede" data-i18n="s.img.lede">Esquemas de cortes por regiones, sin nombres. No sustituyen a las piezas ni a las imágenes reales de la sala de disección.</p></div></header>
+  <div class="card"><div class="field" style="max-width:340px"><label for="imgRA" data-i18n="Resultado de aprendizaje">Resultado de aprendizaje</label><select id="imgRA"></select></div></div>
+  <div class="card" id="imgBody" aria-live="polite"></div>
 </section>
 
 <!-- 3 · CASOS -->
 <section class="screen" data-step="3">
-  <header class="sh" style="--c:#0E8C7A"><div class="sh-ico"><svg class="i"><use href="#i-bulb"/></svg></div><div><p class="sh-step" data-i18n="s.paso3">Paso 3 de 4</p><h2 data-i18n="s.casos">Casos con pistas</h2><p class="sh-lede" data-i18n="s.casos.lede">Razona la relación anatomofuncional. Las pistas te orientan pero no nombran la solución.</p></div></header>
-  <div id="casos"></div>
+  <header class="sh" style="--c:#0E8C7A"><div class="sh-ico"><svg class="i"><use href="#i-bulb"/></svg></div><div><p class="sh-step" data-i18n="s.paso3">Razonamiento anatomofuncional</p><h2 data-i18n="Casos con pistas">Casos con pistas</h2><p class="sh-lede" data-i18n="s.caso.lede">Pide las pistas de una en una: ninguna te da la solución. La corrección es automática y no necesita IA.</p></div></header>
+  <div class="card"><div class="field"><label for="casoSel" data-i18n="Caso">Caso</label><select id="casoSel"></select></div></div>
+  <div class="card" id="casoBody" aria-live="polite"></div>
 </section>
 
 <!-- 4 · PROGRESO -->
 <section class="screen" data-step="4">
-  <header class="sh" style="--c:#C98200"><div class="sh-ico"><svg class="i"><use href="#i-check"/></svg></div><div><p class="sh-step" data-i18n="s.paso4">Paso 4 de 4</p><h2 data-i18n="s.progreso">Mi progreso</h2><p class="sh-lede" data-i18n="s.progreso.lede">Dónde estás y qué toca repasar. Es una orientación para estudiar: no es una nota.</p></div></header>
-  <div id="progreso"></div>
+  <header class="sh" style="--c:#C98200"><div class="sh-ico"><svg class="i"><use href="#i-chart"/></svg></div><div><p class="sh-step" data-i18n="s.paso4">Tu progreso</p><h2 data-i18n="Progreso">Progreso</h2><p class="sh-lede" data-i18n="s.prog.lede">Solo cuenta el contenido ya revisado por el responsable de la asignatura. Es formativo: no es una calificación.</p></div></header>
+  <div class="card" id="progBody"></div>
+  <div class="card"><h3 data-i18n="Consejo de estudio con IA">Consejo de estudio con IA</h3><p class="help" data-i18n="s.cons.ayuda">La IA redacta un consejo con tus cifras; el código comprueba la cita de la guía, los recuentos y el RA prioritario, y marca lo que no coincide. Necesita tu clave de IA.</p><div class="actions" style="margin-top:0"><button class="btn btn-primary" id="btnConsejo" type="button"><svg class="i"><use href="#i-sparkles"/></svg><span data-i18n="Pedir consejo">Pedir consejo</span></button><button class="btn btn-ghost" id="btnExporta" type="button"><svg class="i"><use href="#i-download"/></svg><span data-i18n="Descargar mi registro">Descargar mi registro</span></button><button class="btn btn-ghost" id="btnBorra" type="button"><svg class="i"><use href="#i-trash"/></svg><span data-i18n="Borrar mi progreso">Borrar mi progreso</span></button></div><div id="consejoOut" aria-live="polite"></div></div>
 </section>
 
-<!-- 5 · PROFESORADO (fuera del recorrido) -->
+<!-- 5 · PROFESORADO (sección fuera del recorrido) -->
 <section class="screen" data-step="5">
-  <header class="sh" style="--c:#2E4B6B"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><p class="sh-step" data-i18n="s.prof.paso">Sección aparte</p><h2 data-i18n="s.prof">Panel del profesorado</h2><p class="sh-lede" data-i18n="s.prof.lede">Cobertura del banco, revisión del contenido, exportación y material propio. No tiene contraseña ni recoge datos del alumnado.</p></div></header>
-  <div id="profesorado"></div>
+  <header class="sh" style="--c:#2E4B6B"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><p class="sh-step" data-i18n="s.paso5">Responsable de la asignatura</p><h2 data-i18n="Profesorado">Profesorado</h2><p class="sh-lede" data-i18n="s.prof.lede">Revisa uno a uno los contenidos que ve el alumnado. Las decisiones se guardan en este navegador en cuanto las tomas.</p></div></header>
+  <div class="card"><h3 data-i18n="Revisión">Revisión</h3><div id="revResumen" role="status"></div>
+    <div class="grid3" style="margin-top:10px"><div class="field"><label for="revFEst" data-i18n="Estado">Estado</label><select id="revFEst"></select></div><div class="field"><label for="revFTipo" data-i18n="Tipo">Tipo</label><select id="revFTipo"></select></div><div class="field"><label for="revFTxt" data-i18n="Buscar">Buscar</label><input type="text" id="revFTxt" autocomplete="off"></div></div>
+    <div class="actions"><button class="btn btn-primary" id="btnRevEnvia" type="button"><svg class="i"><use href="#i-upload"/></svg><span data-i18n="Enviar la revisión">Enviar la revisión</span></button><button class="btn btn-ghost" id="btnRevDesc" type="button"><svg class="i"><use href="#i-download"/></svg><span data-i18n="Descargar la revisión (JSON)">Descargar la revisión (JSON)</span></button></div></div>
+  <div id="revLista"></div>
+  <div class="card"><h3 data-i18n="Exportar el banco">Exportar el banco</h3><p class="help" data-i18n="s.gift.ayuda">Preguntas de repaso en formato GIFT (Moodle), solo las revisadas, o todas si lo marcas.</p><label class="fa-chk"><input type="checkbox" id="giftTodas"> <span data-i18n="Incluir las pendientes">Incluir las pendientes</span></label><div class="actions"><button class="btn btn-ghost" id="btnGift" type="button"><svg class="i"><use href="#i-download"/></svg><span data-i18n="Descargar GIFT">Descargar GIFT</span></button></div></div>
 </section>
 </main>
 
-<footer class="fa-foot"><hr><p><b>RutaAnatomIA</b> · SALVADOR MARTÍNEZ PEREZ · Fernando Borrás Rocher · Universidad Miguel Hernández de Elche. <span data-i18n="f.pie">Herramienta de práctica formativa y sin nota: la IA puede equivocarse, no califica, y todo el contenido está pendiente de revisión por el responsable de la asignatura. Tu progreso se guarda solo en este navegador.</span></p></footer>
+<footer class="fa-foot"><hr><p><b>DiseccIA</b> · SALVADOR MARTÍNEZ PEREZ · Fernando Borrás Rocher · Universidad Miguel Hernández de Elche. <span data-i18n="f.pie">Herramienta de apoyo: la IA puede equivocarse y la decisión final es tuya. Tus datos se guardan solo en este navegador.</span></p></footer>
 <div class="bottomnav"><div class="bn-in"><button class="btn btn-ghost" id="navBack" type="button"><svg class="i"><use href="#i-left"/></svg><span data-i18n="Atrás">Atrás</span></button><div class="bn-hint" id="navHint"></div><button class="btn btn-primary" id="navNext" type="button"><span id="navNextTxt">Siguiente</span><svg class="i"><use href="#i-right"/></svg></button></div></div>
 
 <div class="modal" id="mIA" role="dialog" aria-modal="true" aria-labelledby="mIAT"><div class="modal-box"><div class="modal-head"><h2 id="mIAT" data-i18n="Inteligencia artificial">Inteligencia artificial</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body">
@@ -76,6 +83,11 @@
   <div class="field"><label for="selModelo" data-i18n="Modelo">Modelo</label><select id="selModelo"></select><input type="text" id="modelo" hidden autocomplete="off" placeholder="Escribe el nombre exacto del modelo" data-i18n-attr="placeholder:Escribe el nombre exacto del modelo" style="margin-top:8px"></div>
   <div class="actions"><button class="btn btn-ghost btn-sm" id="btnModelos" type="button" data-i18n="Ver los modelos de mi clave">Ver los modelos de mi clave</button></div>
   <p class="help" id="iaEstado" data-i18n="f.ia.ayuda">La clave se guarda solo en este navegador y se envía únicamente a tu proveedor. Cada persona usa la suya y paga su propio uso. Elige un modelo económico: este uso no necesita el más potente.</p></div></div></div>
-<div class="modal" id="mEnvio" role="dialog" aria-modal="true" aria-labelledby="mEnT"><div class="modal-box"><div class="modal-head"><h2 id="mEnT" data-i18n="Esto es lo que saldría hacia tu proveedor de IA">Esto es lo que saldría hacia tu proveedor de IA</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><div id="envioInfo"></div><pre class="fa-pre" id="envioTxt"></pre><label class="fa-chk" style="margin:12px 0"><input type="checkbox" id="envioOk"> <span data-i18n="f.envio.chk">He revisado la muestra y confirmo que puede salir de mi ordenador.</span></label><div class="actions"><button class="btn btn-primary" id="envioSi" type="button" disabled data-i18n="s.enviar">Enviar</button><button class="btn btn-ghost" id="envioNo" type="button" data-i18n="Cancelar">Cancelar</button></div></div></div></div>
+<div class="modal" id="mEnvio" role="dialog" aria-modal="true" aria-labelledby="mEnT"><div class="modal-box"><div class="modal-head"><h2 id="mEnT" data-i18n="Esto es lo que saldría hacia tu proveedor de IA">Esto es lo que saldría hacia tu proveedor de IA</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><div id="envioInfo"></div><pre class="fa-pre" id="envioTxt"></pre><label class="fa-chk" style="margin:12px 0"><input type="checkbox" id="envioOk"> <span data-i18n="f.envio.chk">He revisado la muestra y confirmo que puede salir de mi ordenador.</span></label><div class="actions"><button class="btn btn-primary" id="envioSi" type="button" disabled data-i18n="s.enviar">Enviar y analizar</button><button class="btn btn-ghost" id="envioNo" type="button" data-i18n="Cancelar">Cancelar</button></div></div></div></div>
 <div class="modal" id="mHelp" role="dialog" aria-modal="true" aria-labelledby="mHelpT"><div class="modal-box"><div class="modal-head"><h2 id="mHelpT" data-i18n="Ayuda">Ayuda</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><div class="glos" id="glos"></div></div></div></div>
+<div class="modal" id="mRev" role="dialog" aria-modal="true" aria-labelledby="mRevT"><div class="modal-box"><div class="modal-head"><h2 id="mRevT" data-i18n="Enviar la revisión">Enviar la revisión</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><p class="help" id="mRevRes"></p>
+  <div class="field"><label for="revNombre" data-i18n="Nombre del responsable">Nombre del responsable</label><input type="text" id="revNombre" autocomplete="name"></div>
+  <div class="field"><label for="revCorreo" data-i18n="Correo @umh.es">Correo @umh.es</label><input type="text" id="revCorreo" autocomplete="email" inputmode="email"></div>
+  <p class="help" id="revEstado" role="status"></p>
+  <div class="actions"><button class="btn btn-primary" id="revEnvia" type="button" data-i18n="Enviar">Enviar</button><button class="btn btn-ghost" id="revDesc" type="button" data-i18n="Descargar JSON">Descargar JSON</button></div></div></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

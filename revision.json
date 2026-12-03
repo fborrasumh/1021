@@ -1,0 +1,880 @@
+{
+ "formato": "revision/1",
+ "codigo": "1021",
+ "items": {
+  "item-04-01": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Cuál describe correctamente la posición anatómica?",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-02": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El plano que divide el cuerpo en mitades derecha e izquierda y pasa por la línea media se ",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-03": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Un plano frontal (coronal) separa el cuerpo en…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-04": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Un corte «axial» de tomografía computarizada corresponde al plano…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-05": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En el miembro superior, el codo es ___ respecto de la muñeca.",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-06": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En posición anatómica, el radio es ___ respecto del cúbito.",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-07": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En el sujeto anatómico, el esternón es ___ respecto de la columna vertebral.",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-08": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La piel respecto del músculo esquelético que cubre es…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-09": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La flexión y la extensión del codo se producen en el plano ___ y alrededor de un eje ___.",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-10": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La rotación interna del hombro se produce alrededor del eje…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-11": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La abducción es el movimiento de…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-12": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El «nervio crural» de la guía es el que la Terminologia Anatomica llama…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-13": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El «recto interno» del muslo se denomina actualmente…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-14": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El «nervio ciático poplíteo externo» se corresponde con el nervio…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-15": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El «nervio ciático poplíteo interno» se corresponde con el nervio…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-16": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El músculo «sacrolumbar» de la guía es el que se conoce como…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-17": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "«Oblicuo interno o menor del abdomen» y «oblicuo menor» son…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-18": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El «extensor largo del dedo grueso» es el…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-19": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "«Garganta del pie» es un nombre clásico de…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-20": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En la clasificación ontogénica de la guía, el cuádriceps femoral es un músculo…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-21": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En la nomenclatura anatómica internacional actual, el «peroneo lateral largo» es el múscul",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-04-22": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El tríceps sural está formado por…",
+   "patron": "repaso",
+   "ra": [
+    "04"
+   ]
+  },
+  "item-02-01": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Dónde se produce habitualmente la fecundación?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-02": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Durante la primera semana, ¿cuál es el orden correcto?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-03": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El tipo de implantación del embrión humano es…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-04": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El trofoblasto, en la segunda semana, se diferencia en…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-05": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El disco germinativo bilaminar está formado por…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-06": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La línea primitiva, que marca el inicio de la gastrulación, aparece en la…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-07": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El nudo de Hensen (nódulo primitivo) está situado…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-08": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué proceso transforma el disco bilaminar en trilaminar?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-09": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Cuál de estas estructuras deriva de la cresta neural?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-10": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿De qué parte del mesodermo derivan los somitos?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-11": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué tres porciones se distinguen en el somito?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-12": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La columna vertebral se forma a partir del…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-13": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El núcleo pulposo del disco intervertebral es un resto de la…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-14": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El intestino primitivo se divide en…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-15": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El plegamiento (incurvación) del embrión se produce en…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-16": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El nervio frénico nace de C3-C5 porque el diafragma deriva en parte de…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-17": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Las yemas de los miembros aparecen…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-18": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En una articulación sinovial, la cavidad articular se forma…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-19": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La pelvis ósea resulta de la fusión, en el acetábulo, de…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-20": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué mecanismo osifica el esternón y las costillas?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-21": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué señal molecular de la notocorda ventraliza el tubo neural?",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-22": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Los genes Hox determinan principalmente…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-23": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Las membranas fetales son…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-02-24": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La musculatura autóctona dorsal del tronco procede del…",
+   "patron": "repaso",
+   "ra": [
+    "02"
+   ]
+  },
+  "item-01-01": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué partes componen una vértebra tipo?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-02": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Cuántas vértebras tiene cada región de la columna (sin contar las fusionadas)?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-03": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué vértebra carece de cuerpo vertebral?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-04": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Los agujeros transversos, por donde asciende la arteria vertebral, son característicos de ",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-05": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Las curvaduras de la columna en el plano sagital son…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-06": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El ligamento longitudinal anterior de la columna…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-07": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué costillas se consideran «flotantes»?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-08": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El ángulo esternal (de Louis), entre manubrio y cuerpo del esternón, es útil porque…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-09": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿A qué nivel vertebral atraviesa la vena cava inferior el diafragma?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-10": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué atraviesa el hiato aórtico del diafragma?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-11": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "Por debajo de la línea arqueada, la vaina del recto del abdomen…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-12": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En el trayecto inguinal masculino, ¿qué atraviesa el anillo inguinal profundo?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-13": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La arteria subclavia y el plexo braquial pasan…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-14": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué raíces forman el plexo cervical?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-15": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El músculo esternocleidomastoideo se inserta distalmente en…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-16": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El ligamento iliofemoral (de Bigelow) limita principalmente…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-17": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El ligamento cruzado anterior de la rodilla impide…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-18": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Qué cuatro cabezas tiene el cuádriceps femoral?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-19": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En el triángulo de Scarpa, de lateral a medial, se disponen…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-20": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El conducto de Hunter (aductores) termina en…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-21": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "En el rombo poplíteo, de superficial a profundo, se encuentran…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-22": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "¿Cuántos huesos tiene el tarso?",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-23": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "La articulación de Chopart (mediotarsiana) está formada por…",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "item-01-24": {
+   "estado": "pendiente",
+   "tipo": "item",
+   "titulo": "El grupo anterior de la pierna (tibial anterior, extensor largo de los dedos y del dedo go",
+   "patron": "repaso",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-01": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Dorso · Corte axial esquemático de una vértebra lumbar (vista superior; anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-02": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Cuello · Corte axial esquemático de una vértebra cervical típica (vista superior; anterio",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-03": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Columna · Esquema sagital de la columna vertebral (anterior a la izquierda)",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-04": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Abdomen · Corte axial esquemático de la pared abdominal a nivel L3 (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-05": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Cuello · Corte axial esquemático del cuello a nivel de C6 (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-06": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Pie · Esquema de una radiografía lateral del tobillo y el pie (dedos a la derecha)",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-07": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Tórax · Corte axial esquemático del tórax a nivel T8 (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "01"
+   ]
+  },
+  "img-08": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Muslo · Corte axial esquemático del tercio medio del muslo (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "img-09": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Pierna · Corte axial esquemático del tercio medio de la pierna (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "img-10": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Rodilla · Corte coronal esquemático de la rodilla derecha (visión anterior; la cara medial",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "img-11": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Muslo · Esquema del triángulo de Scarpa derecho (visión anterior; lateral a la izquierda",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "img-12": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Tronco · Esquema del diafragma visto desde abajo (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "img-13": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Pelvis · Corte axial esquemático de la cadera derecha (anterior arriba)",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "img-14": {
+   "estado": "pendiente",
+   "tipo": "imagen",
+   "titulo": "Rodilla · Corte sagital esquemático de la rodilla (anterior a la izquierda)",
+   "patron": "imagen",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-01": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Pie caído tras una fractura del cuello del peroné",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-02": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Bulto inguinal que desciende al escroto",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-03": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Dificultad para subir escaleras tras una cirugía pélvica",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-04": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Cojera tras una inyección glútea",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-05": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Elevación de un hemidiafragma tras cirugía del cuello",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-06": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Pie frío tras una luxación de rodilla",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-07": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Hormigueo en la mano al elevar los brazos",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-08": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Hombro caído tras una biopsia de ganglio cervical",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-09": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Punción lumbar en un adulto",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-10": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Anciana con la pierna acortada y girada hacia fuera",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-11": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Esguince de tobillo al pisar un bordillo",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-12": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "Dolor ciático por una hernia discal posterolateral L4-L5",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  },
+  "caso-13": {
+   "estado": "pendiente",
+   "tipo": "caso",
+   "titulo": "No puede cruzar las piernas",
+   "patron": "tutor",
+   "ra": [
+    "03"
+   ]
+  }
+ },
+ "historial": []
+}
